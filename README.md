@@ -23,6 +23,5 @@ A responsive static website built with semantic HTML5 and CSS3 for an online lea
 
 ## How to Open
 
-1. Clone or download the repository.
-2. Open `index.html` directly in any web browser.
-3. Optional: Enable GitHub Pages from **Settings -> Pages -> Deploy from `main` branch**.
+1. Clone or download the repository and open `index.html` in any web browser.
+2. **Live Site (GitHub Pages):** https://surfingtheinanimatesenses.github.io/Web-Dev--Capstone-project/
